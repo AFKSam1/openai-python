@@ -25,6 +25,9 @@ class FileFile(TypedDict, total=False):
     filename: str
     """The name of the file, used when passing the file to the model as a string."""
 
+    mime_type: str
+    """The MIME type of the file (e.g., 'application/pdf' for PDF files)."""
+
 
 class File(TypedDict, total=False):
     file: Required[FileFile]

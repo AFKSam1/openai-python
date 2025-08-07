@@ -50,6 +50,9 @@ class FileObject(BaseModel):
     expires_at: Optional[int] = None
     """The Unix timestamp (in seconds) for when the file will expire."""
 
+    mime_type: Optional[str] = None
+    """The MIME type of the file."""
+
     status_details: Optional[str] = None
     """Deprecated.
 
